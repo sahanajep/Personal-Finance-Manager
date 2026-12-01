@@ -2,6 +2,12 @@
 
 A personal finance management application built with Python, Streamlit, SQLite, Pandas, and Plotly. The application helps users track expenses, manage monthly budgets, monitor outstanding debt, and visualize spending habits through an interactive dashboard.
 
+## Live Demo
+
+- **Application:** https://personal-finance-manager-n85r6xib3xylhqfpoxnxi3.streamlit.app/
+- **Source Code:** https://github.com/sahanajep/Personal-Finance-Manager/tree/main
+## Video Demonstration:
+
 ## Screenshots
 
 ### Spending Dashboard
